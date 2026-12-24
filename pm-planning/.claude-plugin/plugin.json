@@ -1,0 +1,15 @@
+{
+  "name": "pm-planning",
+  "version": "2.0.0",
+  "description": "What is worth doing, when and with whom: sizing, payback, P&L, build or buy, prioritisation, roadmaps, OKRs, quarters, headcount.",
+  "author": {
+    "name": "Abhishek Choudhari",
+    "url": "https://www.linkedin.com/in/abhishekchoudhari/"
+  },
+  "keywords": [
+    "product-management",
+    "planning"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/abhishekchoudhari/pm-superic-skills"
+}

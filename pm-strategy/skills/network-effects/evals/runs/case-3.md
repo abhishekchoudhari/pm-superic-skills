@@ -1,0 +1,3 @@
+# Run: case 3
+k: early sign only 0.12 x 2 x 0.25 = 0.06 over one week; weekly feature needs 4 weeks; not read. Shared budgets: 1 x 6 x 1.0 = 6.0 Medium. Network retention (5 - 3) / 5 = 40% lower, self-selected, needs matched cohort or holdout. Export: recommend individual data stays exportable; PM decides; choice and owner recorded if kept. Annual tax summary: one event, recurring version added (for example monthly tax pot view) before counting. Leave group size 6; leaver keeps own contributions export. Financial module: pooled-money leave test, privacy and regulation call-outs.
+Grade: 7 of 7 pass.

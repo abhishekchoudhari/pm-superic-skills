@@ -1,0 +1,7 @@
+# Mix rule
+
+Load this file at Step 1 when the mix check in Step 3 explains a drop in revenue per user, and at Step 3 check 6 when a driver outside product control moved.
+
+**Mix rule:** if the mix check in Step 3 explains a drop in revenue per user (each cohort held and only the blend fell), report the weakest dimension as "mix, no product dimension weak". Treat it as an acquisition review, not a growth lever, and give it no LTV credit: cutting customers who earn less than the average lifts the average and lowers total value whenever they are profitable. Judge those channels on net LTV against acquisition cost. Pick the first lever from the remaining dimensions (depth of use, breadth, lifespan), starting with the one furthest below its own cohort baseline. The PM decides, and records any other choice with its owner.
+
+**External driver rule (Step 3 check 6):** a fall in revenue or balance per user can come from a driver the product does not control, such as market interest rates, seasonality, input prices or a partner's terms. List each one as a candidate cause beside the product causes. Size it with the simplest split the data allows (for example the stream's rate or price before and after, times the same volume), and give that part no product credit and no LTV lever. Size the product causes on what is left. If the metric is modelled (lifetime value, a forecast), first confirm the fall in realised revenue, then list the model assumptions that could bias it.

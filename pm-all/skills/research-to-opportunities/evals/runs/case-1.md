@@ -1,0 +1,9 @@
+# Run: case 1 (first pass, current SKILL.md)
+
+Questions all answered (6 interviews, IDs and roles, paste; goal; outcome with baseline and target; live product; two weeks and 5% live test; deciders). Support: marketing seen, others not asked. No batch. Straight through.
+Step 1 summarize-interview (Discovery), Full because six arrive together. Summaries by P1 designer ... P6 developer; tally: late payers 5 of 6, retyping client details 3 of 6, tax line 2 of 6; numbers for opportunity scoring from the notes (no importance or satisfaction ratings were stated, so ratings come from the skill's rules and are labelled).
+Step 2 user-research-synthesis (Discovery), Full synthesis report. Themes with frequency and intensity: late payers (P1, P2, P4, P5, P6), client details (P1, P3, P4), tax line (P2, P5). What works: reminders welcomed if editable (P1, P6). What fails: cold tone (P5), fear of annoying clients (P2). Segment pattern: P3 pays on time and does not chase. Confidence medium-low (six people).
+Step 3 opportunity-solution-tree (Discovery), Standard (6 is 5 or more). Outcome check: invoices sent 3.1 to 4.0. Opportunities ranked: chasing late payers first. Solutions: editable reminder templates; one tap reminder; client address book. PM decides: opportunity chosen late payment chasing; owner role product lead; date.
+Step 4 assumption-mapping (Discovery), existing-product. Critical first: clients accept reminders sent in the user's name (Value, low); users accept tone with editable text; deliverability (Feasibility). Viability: marketing seen; sales, finance, legal not confirmed.
+Step 5 brainstorm-experiments (Discovery), existing-product. 5% live test allowed. Options: fake door on the reminder button; Wizard of Oz reminders sent by support; editable template A/B. Each with metric and threshold (for example 20% of exposed users tap the reminder button; threshold illustrative). PM decides.
+Pack complete. All criteria pass.

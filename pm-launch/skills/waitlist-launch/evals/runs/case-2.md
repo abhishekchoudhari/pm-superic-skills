@@ -1,0 +1,2 @@
+# Run: case 2 (Quick check)
+Q1 answered; capacity default unknown (gap). Helps: capacity below demand no; not ready for everyone no; feedback from a small group: no; thin network: no: Helps 0 of 4. Hurts: free alternative: no, time-bound: no, wait: no: 0 of 3. Result: no waitlist, launch open. Ends there; no waves or referral rules. A waitlist kept open only to look popular fails the test. The PM decides.

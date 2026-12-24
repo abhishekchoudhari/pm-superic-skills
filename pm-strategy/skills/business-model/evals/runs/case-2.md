@@ -1,0 +1,4 @@
+# Run: case 2
+First pass (before fix): fail on criterion 2. Section 5 said BMC asks all questions, "use defaults" was not covered, so the agent could either stall or ask five questions. Fix: section 5 now says that on "use defaults" ask only Q1 when missing.
+After fix: Mode business-model-canvas (PM named it). No questions asked; Q1 given. Nine blocks filled; key partners and key resources tagged assumption. One line: "New product with no operating history; partners and resources are guesses. Choice: PM, BMC." No repeat. Economics: LTV = contribution per month / churn; churn unknown, so LTV is a gap; threshold 3 times CAC (illustrative). Gaps lists Q2 to Q5 defaults. Ends with Business Model Canvas credit line.
+Grade: 1 pass, 2 pass (after fix), 3 pass, 4 pass, 5 pass, 6 pass, 7 pass. 7 of 7.

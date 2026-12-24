@@ -1,0 +1,15 @@
+{
+  "name": "pm-strategy",
+  "version": "2.0.0",
+  "description": "Where we play and how we win: vision, strategy, business model, pricing, competition, segments.",
+  "author": {
+    "name": "Abhishek Choudhari",
+    "url": "https://www.linkedin.com/in/abhishekchoudhari/"
+  },
+  "keywords": [
+    "product-management",
+    "strategy"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/abhishekchoudhari/pm-superic-skills"
+}

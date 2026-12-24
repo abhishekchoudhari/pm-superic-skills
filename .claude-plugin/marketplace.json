@@ -1,0 +1,72 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "pm-superic-skills",
+  "version": "2.0.0",
+  "description": "Product management skills for every stage of the product lifecycle, in eight standalone plugins plus an optional fintech pack. Start anywhere.",
+  "owner": {
+    "name": "Abhishek Choudhari",
+    "url": "https://www.linkedin.com/in/abhishekchoudhari/"
+  },
+  "plugins": [
+    {
+      "name": "pm-all",
+      "description": "Installs all eight core PM plugins in one step (Strategy, Planning, Discovery, Build, Launch, Analytics, Growth, Operations), plus a router skill and chain skills that run whole workflows. Each chain and the router is an Agent Skill that works in any harness that loads skills, with /pm and /pm-all commands as optional shortcuts in Claude Code.",
+      "source": "./pm-all",
+      "category": "product-management"
+    },
+    {
+      "name": "pm-strategy",
+      "description": "Where we play and how we win: vision, strategy, business model, pricing, competition, segments.",
+      "source": "./pm-strategy",
+      "category": "product-management"
+    },
+    {
+      "name": "pm-planning",
+      "description": "What is worth doing, when and with whom: sizing, payback, P&L, build or buy, prioritisation, roadmaps, OKRs, quarters, headcount.",
+      "source": "./pm-planning",
+      "category": "product-management"
+    },
+    {
+      "name": "pm-discovery",
+      "description": "Understand customers and test ideas: feedback, interviews, research synthesis, personas, opportunities, ideas, assumptions, experiments.",
+      "source": "./pm-discovery",
+      "category": "product-management"
+    },
+    {
+      "name": "pm-build",
+      "description": "Turn an idea into a buildable spec: PRDs, PRD review, design briefs, epics, stories, sprints, test scenarios.",
+      "source": "./pm-build",
+      "category": "product-management"
+    },
+    {
+      "name": "pm-launch",
+      "description": "Ship safely and take it to market: staged releases, pre-mortems, release notes, go-to-market, market entry, positioning.",
+      "source": "./pm-launch",
+      "category": "product-management"
+    },
+    {
+      "name": "pm-analytics",
+      "description": "Measure and explain what is happening: North Star, dashboards, funnels, cohorts, retention diagnosis, unit economics, SQL.",
+      "source": "./pm-analytics",
+      "category": "product-management"
+    },
+    {
+      "name": "pm-growth",
+      "description": "Grow the customers you already have: growth loops, activation, retention, referral, partners, creators, lifetime value.",
+      "source": "./pm-growth",
+      "category": "product-management"
+    },
+    {
+      "name": "pm-operations",
+      "description": "Run the team rhythm: meeting rhythm, stakeholder updates, stakeholder maps, meeting notes, retros, commitment tracking, utilities.",
+      "source": "./pm-operations",
+      "category": "product-management"
+    },
+    {
+      "name": "pm-fintech",
+      "description": "Product design for financial services: credit, pay later, savings, investment, accounts, payment rails, collections, verification, fraud, lending and payment analytics.",
+      "source": "./pm-fintech",
+      "category": "product-management"
+    }
+  ]
+}

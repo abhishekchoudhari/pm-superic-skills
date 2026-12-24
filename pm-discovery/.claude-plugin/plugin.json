@@ -1,0 +1,15 @@
+{
+  "name": "pm-discovery",
+  "version": "2.0.0",
+  "description": "Understand customers and test ideas: feedback, interviews, research synthesis, personas, opportunities, ideas, assumptions, experiments.",
+  "author": {
+    "name": "Abhishek Choudhari",
+    "url": "https://www.linkedin.com/in/abhishekchoudhari/"
+  },
+  "keywords": [
+    "product-management",
+    "discovery"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/abhishekchoudhari/pm-superic-skills"
+}

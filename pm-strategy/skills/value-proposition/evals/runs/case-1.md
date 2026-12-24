@@ -1,0 +1,3 @@
+# Run: case 1
+Segment: flatmates 20 to 30 in shared rentals who chase each other; out: couples, owners with lodgers. Targets: pay without chasing (5,2), see who owes what (4,2). Secure payments (5,4): table stakes, kept as requirement, no claim. Fees (3,3) dropped. Job line written. Evidence tag: 12 interviews. Capabilities: automatic reminders from the app, shared ledger view; both with facts to confirm. Alternatives: best on chasing effort (5 vs 3), clarity 4 vs best 4: pass; ranking from interviews. Switching cost: re-adding flatmates. After: from "chasing 3 times a month" to "no chasing" (measure assumed, tagged). Statement (31 words). Test plan, Gaps, credit line.
+Grade: 8 of 8 pass.

@@ -1,0 +1,15 @@
+{
+  "name": "pm-fintech",
+  "version": "2.0.0",
+  "description": "Product design for financial services: credit, pay later, savings, investment, accounts, payment rails, collections, verification, fraud, lending and payment analytics.",
+  "author": {
+    "name": "Abhishek Choudhari",
+    "url": "https://www.linkedin.com/in/abhishekchoudhari/"
+  },
+  "keywords": [
+    "product-management",
+    "fintech"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/abhishekchoudhari/pm-superic-skills"
+}

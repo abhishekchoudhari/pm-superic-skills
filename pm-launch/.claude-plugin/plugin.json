@@ -1,0 +1,15 @@
+{
+  "name": "pm-launch",
+  "version": "2.0.0",
+  "description": "Ship safely and take it to market: staged releases, pre-mortems, release notes, go-to-market, market entry, positioning.",
+  "author": {
+    "name": "Abhishek Choudhari",
+    "url": "https://www.linkedin.com/in/abhishekchoudhari/"
+  },
+  "keywords": [
+    "product-management",
+    "launch"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/abhishekchoudhari/pm-superic-skills"
+}

@@ -1,0 +1,6 @@
+# Run: case 3
+Class Major: money, core flow, partner/markets, hard to reverse, irreversible harm possible. Release flag plus operational kill switch, both tested before the first external user.
+Top risk: rollback needs a two hour deployment: build and rehearse a switch first. Recommend the Major ladder (Internal, 1%, 5%, 25%, 50%, 100%), several markets: finish one, prove in a differing second. If you go to 100% Friday: "Choice: 100% on Friday, owner: [name]".
+Impact: 200 users at 1% cannot show a revenue change; last month mixes season and campaigns. Use a concurrent random control; compute n per arm from the control rate and smallest change; read after the window.
+Live: confirmed duplicate charge = rollback threshold: recommend rolling back now, investigate after. Error rate 0.9% above twice baseline (0.8%): pause threshold also breached. Owner decides.
+Money reference: correction process, owner, time limit for the duplicate charge; reconciliation breaks and duplicate transactions as guardrails; correction named before step one or hold. Fail safe: unknown availability condition = off. Decision line: [date], 5% step, duplicate charge and error 0.9%, recommend rollback, owner. Regulation call-out.

@@ -1,0 +1,3 @@
+# Run: case 1
+Questions: none outstanding. Nine sections. GTM and sentiment: no-change lines. A: price cut 10 to 8, effective 12 Nov (fact). Response: price is a top-three reason, no equivalent in flight stated, so Reframe or Accelerate; chosen Reframe (we cannot match it soon unless PM says otherwise). B: savings goals touches buyer reason three: Accelerate if equivalent planned, else Reframe. B hiring: 4 roles in 30 days = High, labelled inference. C funding: amount not stated (Unknown). Implication 1 High (price, segment 60%). Each has action and date. Gaps list unchecked sources.
+Grade: 8 of 8 pass.

@@ -1,0 +1,6 @@
+# Run 3 (Standard)
+Baseline trial-to-paid 5% is given. Best-ever movement 9 points, typical unknown: commitment at about two thirds = +6 points, 5% to 11% (illustrative), listed under Gaps to confirm; 9 is stretch.
+Sample check for the checklist test: 16 x 0.05 x 0.95 / 0.01^2 = 7,600 per arm for a 1 point change. 1,500 trials a week x 6 weeks = 9,000, so 4,500 per arm. Not enough to read a 1 point change by week 6. Options: aim to detect 2 points (about 1,900 per arm, fits), run about 10 weeks, or move the date. So the milestone is written for a 2 point change by week 6, flagged, and PM chooses.
+Set C: "I would narrow set C: three learning milestones means the objective is still too uncertain, and I recommend pairing two of them with a known baseline lever. You asked for all three as learning milestones, so here it is." Set C built with three milestones (market question, price question, channel question), each "By week N, we know whether ..." Choice and owner: [PM, recorded]. Warning not repeated elsewhere.
+Sets A and B: one learning milestone each. No metrics invented beyond the 5% baseline; other baselines listed as gaps with the same no-baseline treatment.
+Language: all recommendations, no gate words.

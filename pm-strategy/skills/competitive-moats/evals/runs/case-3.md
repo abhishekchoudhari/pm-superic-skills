@@ -1,0 +1,3 @@
+# Run: case 3
+Data moat: 5,000 users is not a top-three position, so data is not the main moat (top-three test). Exclusive deal: end date in 9 months on the roadmap; paired with switching costs, which do not expire at renewal. B network effects 4: not attacked. B switching costs 2 is also low for us (2), so take B's next lowest moat where we score above 2 and above B: none supports it on current estimates; recorded as gap, plan is to raise our switching costs first. Defence: reuse the deal and our switching-cost build, no price cut. B scores marked estimates.
+Grade: 7 of 7 pass (criterion 7: no override given, no warning repeated).

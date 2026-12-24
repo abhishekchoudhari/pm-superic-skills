@@ -1,0 +1,65 @@
+# Curated skills for Microsoft 365 Copilot Cowork personal skills
+# (OneDrive /Documents/Cowork/skills/). At most 50 entries, one skill name per line.
+#
+# Rule: every chain listed here must have all its step skills listed too, so nothing in
+# the bundle stops half way. tools/package.py fails if a step is missing.
+#
+# competitor-moved and enter-new-market are left out to make room for everyday skills.
+# To add one, add its steps and remove other entries. The admin route
+# (dist/m365-apps/) carries all 120 skills and does not read this file.
+
+# Router and chains (10)
+pm-router
+chain-builder
+idea-to-prd
+metric-dropped
+plan-the-quarter
+feedback-to-roadmap
+research-to-opportunities
+launch-ready
+pricing-change
+weekly-update
+
+# Steps of those chains (29)
+opportunity-sizing
+assumption-mapping
+create-prd
+review-prd
+growth-accounting
+funnel-analysis
+cohort-analysis
+retention-diagnostics
+north-star-metric
+brainstorm-okrs
+headcount-allocation
+quarterly-planning
+customer-feedback-analysis
+analyze-feature-requests
+feature-prioritization
+outcome-roadmap
+summarize-interview
+user-research-synthesis
+opportunity-solution-tree
+brainstorm-experiments
+pre-mortem
+release-management
+market-launch-playbook
+release-notes
+pricing-strategy
+tier-design
+payback-analysis
+product-metrics-dashboard
+executive-stakeholder-update
+
+# Everyday skills (11)
+product-strategy
+competitor-analysis
+gtm-strategy
+interview-script
+user-personas
+ab-test-analysis
+user-stories
+prd-to-epics
+meeting-notes
+stakeholder-map
+sprint-retro

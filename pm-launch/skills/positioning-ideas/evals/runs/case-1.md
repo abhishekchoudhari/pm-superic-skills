@@ -1,0 +1,9 @@
+# Run: case 1 (Standard)
+Competitor set: Budget app A (direct, auto tracking, public source), Budget app B (direct, free, public source), a high-street adviser (indirect, human advice, fee, public source), spreadsheet by hand (alternative, research 3 of 8), doing nothing (alternative, research 4 of 8; combined as one "by hand or nothing" row with both counts). Customers compare us with budgeting apps (7 of 8, research).
+Open territory: "a person you can ask, at app price". Wanted: 5 of 8 would pay for a person. Provable: demo in 30 days (coach reply time). Hard to copy: app makers would have to staff coaches; adviser would have to cut fee. Passes all three.
+Five ideas: Customer (first-job graduates ignored by advisers); Outcome (a plan you keep past week two); Approach (15 minutes of a person each month); Alternative (replaces the spreadsheet you stop updating); Belief (money habits beat money tools).
+Category check: "stresses human advice" in category "budgeting app": the high-street adviser leads on human advice; narrow category to "money coach" or frame against doing nothing; noted in rationale.
+Scores (Distinct, Valued, Provable): Customer 2,1,2 = 5; Approach 2,1,2 = 5; Alternative 1,1,2 = 4; Belief 2,0,1 = 3; Outcome 1,1,0 = 2 ("users save more" is a hypothesis, Provable 0). Valued is 1 at most because 8 interviews is thin evidence.
+Decisions: tie at 5 on total, Provable and Valued: PM picks; recommended Customer, choice recorded, Approach Test, Alternative Reserve, Belief and Outcome Drop.
+Test: top two, five people each (ten if rebrand), restate unprompted before competitors shown; pass: 3 of 5 restate the gist and name the audience; five is directional.
+"The only" not used. Regulation call-out for claims about saving. Gaps: competitor facts public source unchecked; "users save more" hypothesis.

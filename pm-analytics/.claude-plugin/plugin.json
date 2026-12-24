@@ -1,0 +1,15 @@
+{
+  "name": "pm-analytics",
+  "version": "2.0.0",
+  "description": "Measure and explain what is happening: North Star, dashboards, funnels, cohorts, retention diagnosis, unit economics, SQL.",
+  "author": {
+    "name": "Abhishek Choudhari",
+    "url": "https://www.linkedin.com/in/abhishekchoudhari/"
+  },
+  "keywords": [
+    "product-management",
+    "analytics"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/abhishekchoudhari/pm-superic-skills"
+}

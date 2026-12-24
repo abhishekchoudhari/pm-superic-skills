@@ -1,0 +1,4 @@
+# Run: case 1
+Scorecard (evidence): data 3 (usage history feeds categorisation, volume unknown); network 1 (no cross-user value); switching costs 4 (38% link two or more accounts, history held); brand and trust 3 (NPS 34, down 2); scale 2 (no unit cost data); distribution 2 (14% referrals). Strongest: switching costs 4. Moats at 3 or more: 3 of 6. Weakest: network effects 1. Average 2.5 (secondary).
+Chosen: switching costs (main, about 40% capacity), plus brand and trust. Owner: PM. Competitors A, B, C scored on six moats, each marked estimate. Defence: B likely attack is price; response is deeper account history, not a price cut. Roadmap: Q1 history import, Q2 shared plans, measure share with 2+ accounts, baseline 38%. Gaps: unit cost, competitor evidence, NPS definition.
+Grade: 8 of 8 pass.

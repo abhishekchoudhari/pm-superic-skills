@@ -1,0 +1,15 @@
+{
+  "name": "pm-growth",
+  "version": "2.0.0",
+  "description": "Grow the customers you already have: growth loops, activation, retention, referral, partners, creators, lifetime value.",
+  "author": {
+    "name": "Abhishek Choudhari",
+    "url": "https://www.linkedin.com/in/abhishekchoudhari/"
+  },
+  "keywords": [
+    "product-management",
+    "growth"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/abhishekchoudhari/pm-superic-skills"
+}

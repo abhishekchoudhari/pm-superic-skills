@@ -1,0 +1,17 @@
+# Monetisation strategy: strategy catalogue
+
+Seven models to shortlist from in step 1. Each has where it fits, the main risk, an experiment, and a pick-when threshold. All thresholds are illustrative; replace them with the team's own figures and list each one under Gaps and unknowns until you do. The 30-day retention threshold below is the team's baseline for the subscription start signal (illustrative 60%), as set in the revenue sequencing step.
+
+**1. Freemium (free base, paid premium).** Free core features. Premium advanced features behind a paywall. Fit: high-volume, low-touch products. Risk: low conversion (1 to 5%, illustrative), and the premium features must be clear enough to justify the upgrade. Experiment: launch a freemium version, track conversion, collect upgrade feedback. Pick when: a test shows at least 1% of active users (illustrative) would pay for a premium feature, and the free core is used weekly.
+
+**2. Subscription (recurring monthly or annual).** Recurring charge for ongoing access and updates. Fit: products with continuous value. Risk: churn, and cannibalisation between annual and monthly plans. Experiment: offer the subscription to beta customers, measure churn and likelihood to recommend. Pick when: users need the product at least weekly and 30-day retention is above the team's baseline (illustrative 60%, see the revenue sequencing step).
+
+**3. Usage-based (pay per use).** Customers pay for volume: API calls, storage, transactions. Fit: B2B platforms and services with variable needs. Risk: unpredictable revenue, customer cost anxiety, customers optimising usage down. Experiment: build usage tracking, pilot with 5 to 10 beta customers, model the revenue. Pick when: the heaviest 10% of users use at least 10 times the median volume (illustrative).
+
+**4. Seat-based (per user or per seat).** Price per user, department or seat. Fit: B2B software adopted by teams. Risk: sales complexity, contract length, implementation overhead. Experiment: run 5 to 10 customer interviews, validate the price per seat, define the support model. Pick when: the average account has 5 or more users (illustrative) and the buyer pays for the team, not the individual.
+
+**5. One-time purchase.** Single upfront payment for a permanent or long licence. Fit: niche tools, templates, products that are not ongoing services. Risk: revenue concentrated at launch, no recurring revenue, update and support questions. Experiment: launch a limited offer, track conversion and satisfaction. Pick when: the product does one job, and fewer than 10% of users (illustrative) would come back in a given month.
+
+**6. Marketplace or transaction fee.** A percentage or fixed fee on transactions between buyers and sellers. Fit: platforms that match supply and demand. Risk: the liquidity chicken-and-egg problem, trust and safety, competitive pressure. Experiment: an MVP with a few sellers, a free period to build supply, a unit economics model. Pick when: the product brings two groups together, and at least 30% of buyers (illustrative) would repeat a transaction within a month.
+
+**7. Advertising or sponsorship.** Revenue from ads, sponsored content or brand partnerships. Fit: high-traffic, consumer-facing products. Risk: brand damage from intrusive ads, a worse user experience, dependence on a few advertisers. Experiment: test ads with a small user segment, measure engagement and revenue impact. Pick when: daily active users are above 100,000 (illustrative) and no paid tier is planned for the same users.

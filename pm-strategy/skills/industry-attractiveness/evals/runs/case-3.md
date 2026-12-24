@@ -1,0 +1,3 @@
+# Run: case 3
+Supplier: few suppliers, high switching cost, critical or unique (one signal with no substitute) = 3 High, 0 Low: High. Rivalry: many similar, flat growth, price competition = 3 High; clear leader = 1 Low: High. Substitutes: good, cheap, improving = 3 High: High. Buyers: many small (Low), high switching cost (Low) = 2 Low only: Medium, gap. Entrants: licence and high capital = Low signals 2: Medium, call-out. Call: Unattractive (3 High). One line: count says Unattractive; the PM's entry choice is recorded with owner. Movable: rivalry and substitutes (differentiation); processor concentration not movable short term. Prioritised accordingly.
+Grade: 7 of 7 pass.

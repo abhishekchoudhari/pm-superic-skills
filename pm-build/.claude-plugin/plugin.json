@@ -1,0 +1,15 @@
+{
+  "name": "pm-build",
+  "version": "2.0.0",
+  "description": "Turn an idea into a buildable spec: PRDs, PRD review, design briefs, epics, stories, sprints, test scenarios.",
+  "author": {
+    "name": "Abhishek Choudhari",
+    "url": "https://www.linkedin.com/in/abhishekchoudhari/"
+  },
+  "keywords": [
+    "product-management",
+    "build"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/abhishekchoudhari/pm-superic-skills"
+}

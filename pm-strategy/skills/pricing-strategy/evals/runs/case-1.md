@@ -1,0 +1,3 @@
+# Run: case 1
+Value check: A = 480 (12 tutor hours x 40), V = 480, M = 4, ceiling 30% x 480 / 4 = 36, cost 4, floor 4 / 0.4 = 10. Band 12, 20, 28 (pricing pages, today): low 12, mid 20, high 28; mid position. Model: flat rate, season pass for 4 months as prepaid option; metric: exam course (predictable, measurable). Survey 120: range 15 to 28, best 21, hypothesis until live purchases. Opening 20: step 7 row "all three ranges overlap", round price near mid. Test: 20 vs 24, d = 0.05 - 0.04167 = 0.00833, n = 16 x 0.05 x 0.95 / 0.00833^2 = 10,944 per arm; metric revenue per visitor over first billing period; rule written. No existing payers. Call-out present.
+Grade: 8 of 8 pass.

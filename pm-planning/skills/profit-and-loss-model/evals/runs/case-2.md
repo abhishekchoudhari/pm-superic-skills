@@ -1,0 +1,4 @@
+# Run 2
+Turn 1: "Questions, defaults in brackets: 1) Which product and period? 2) Revenue sources, volume and price (one line, priced per unit)? 3) Costs that rise with each unit sold (none, flagged)? 4) Fixed cost base (headcount times loaded cost, else a gap)?"
+Turn 2: Quick, one scenario (Quick shows one; a plan should use Standard with low, base and high). Unit: one subscriber. Revenue: average subscribers [placeholder, illustrative] x price [placeholder] x 12. Variable costs: none given, flagged as a gap (hosting, processing, support to confirm). Fixed: team and marketing, to confirm. Every figure is a placeholder. No benchmark margin used. Break-even: fixed costs / contribution per unit (formula only).
+Recommend Standard before using this in a plan: it adds low and high scenarios, sensitivity and a line ranking.

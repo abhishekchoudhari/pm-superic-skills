@@ -1,0 +1,3 @@
+# Run: case 3
+Baseline: live 18,000 a month (interchange). Planned subscription 4,000 on its own line (next quarter). Deferred commission 2,000 on its own line, start signal 100,000 users. Churn read: not yet; window ends 90 days after the last enrolled user. Early gap: 6.0 vs 4.8 is 25% above control (relative), a sign only. Adoption 4%: hold at the test share, re-read after the window. Free-plan promise: existing users stay free, or 30 days' notice and a plain explanation; the PM decides. Interchange not counted as incremental. Sequence, who-pays map and financial module included. No rule stated.
+Grade: 8 of 8 pass.

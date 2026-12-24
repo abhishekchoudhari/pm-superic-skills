@@ -1,0 +1,3 @@
+# Run: case 2 (first pass, current SKILL.md)
+
+Batch of 6 with defaults: 1 where the feedback is, how much, any survey export (no default, asked); 2 period, groups, area (last 90 days, all groups, general); 3 outcome and company objectives (retention; objectives inferred and listed as gaps); 4 accounts in the target segment and any promise (unknown, demand as account counts only; none); 5 capacity and committed items (unknown, effort with no capacity check; nothing committed); 6 roadmap, months, readers (no roadmap, ranked picks become the list; 3 months; team and leadership). Run style: Step through default. Nothing run; no theme or count stated. All criteria pass.

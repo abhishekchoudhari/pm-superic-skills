@@ -1,0 +1,3 @@
+# Run: case 1
+Rivalry: High signals: many rivals, little difference, price comparison (3); Low: fast growth (1). High 3 / Low 1 = High. Supplier: few suppliers, high switching cost (2 High) = Medium with note, gap. Buyer: many small, cancel monthly (switch easily is High): Low 1, High 1 = Medium, gap. Substitutes: solar and grid exist (Medium, gap). Entrants: licence and moderate capital: Medium. Industry call: forces High: 1; not Attractive (a force is High); Moderate. Responses for all five. Priority: rivalry, then forces the product can move; supplier concentration noted as not movable short term. Licence: call-out. Depth and chooser recorded. No market size.
+Grade: 8 of 8 pass.

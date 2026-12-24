@@ -1,0 +1,8 @@
+# Run: case 1 (first pass, current SKILL.md)
+
+Questions all answered. No batch. Straight through.
+Step 1 competitor-intelligence-brief (Strategy), Quick scan (sections product, pricing, go to market, watch list). Moves: price cut 10 to 7 per seat (fact, pricing page seen 2 Dec); template gallery (fact, release notes 1 Dec). Inference: aims at teams of 5 to 20. Sources: pricing page, release notes (types named); not checked: job board, filings. Response: pricing move hits a top buyer reason for our group and we cannot match it soon: Reframe; template gallery: Monitor. Watch list: seat caps, annual terms, a rival integrations launch.
+Step 2 competitive-moats (Strategy), Quick scan. Scorecard: support response (proven, median 2 hours, strong), integrations (not proven, hypothesis, score held low), switching cost (moderate). Weakest: price position. One defence move: bundle priority support with annual terms. PM decides: pause; accept.
+Step 3 positioning-ideas (Launch), Standard set. Competitor map with Rival A and the two others; five ideas scored for distinct, valued, provable; recommends "the fastest answers in team work" as provable by the 2 hour median; test plan. PM decides: pause.
+Step 4 competitive-battlecard (Launch), Standard card. Price for 10 seats annual: ours 12 x 10 x 12 = 1,440; theirs 7 x 10 x 12 = 840; gap 600, 41.7% of ours. Where they win: price. Where we win: support response (proven). Win rate against Rival A: 5 of 14 (35.7%); price named in 7 of 9 losses. Integrations claim excluded (unproven). Claims labelled; legal owner reviews before use. PM decides which claims go in.
+Pack complete with decisions and gaps. All criteria pass.

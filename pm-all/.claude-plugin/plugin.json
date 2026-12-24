@@ -1,0 +1,29 @@
+{
+  "name": "pm-all",
+  "version": "2.0.0",
+  "description": "Installs all eight core PM plugins in one step (Strategy, Planning, Discovery, Build, Launch, Analytics, Growth, Operations), plus a router skill and chain skills that run whole workflows. Each chain and the router is an Agent Skill that works in any harness that loads skills, with /pm and /pm-all commands as optional shortcuts in Claude Code.",
+  "author": {
+    "name": "Abhishek Choudhari",
+    "url": "https://www.linkedin.com/in/abhishekchoudhari/"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/abhishekchoudhari/pm-superic-skills",
+  "dependencies": [
+    "pm-strategy",
+    "pm-planning",
+    "pm-discovery",
+    "pm-build",
+    "pm-launch",
+    "pm-analytics",
+    "pm-growth",
+    "pm-operations"
+  ],
+  "keywords": [
+    "agent-skills",
+    "bundle",
+    "pm",
+    "product-management",
+    "router",
+    "workflow"
+  ]
+}

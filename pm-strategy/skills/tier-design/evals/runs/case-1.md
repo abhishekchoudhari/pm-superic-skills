@@ -1,0 +1,3 @@
+# Run: case 1
+Class Medium; value-first (benefit nameable in time: 20 a month). Two tiers; limit on saved plans (3). Price: 10% to 30% of 20 = 2 to 6; launch 5. Net benefit 15; margin 5 - 0.75 - 1 = 3.25 = 65%. Annual 5 x 12 x 0.8 = 48, effective 4.00. Test 5 vs 6: d = 0.04 - 0.04 x 5/6 = 0.00667; n = 16 x 0.04 x 0.96 / 0.00667^2 = 13,824 per arm; 10% holdout; decide on first-month value. Retention guard: payers per arm 553 (4% of 13,824); detectable gap sqrt(16 x 0.75 x 0.25 / 553) = 0.074, about 7 points; read at enrolment plus 3 months. Trigger: fourth plan saved; messages both versions; no paid prompt in first 45 days. Gaps: survey value, platform fee, baseline.
+Grade: 8 of 8 pass.

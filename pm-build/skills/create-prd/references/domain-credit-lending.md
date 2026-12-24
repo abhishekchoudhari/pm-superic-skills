@@ -1,0 +1,3 @@
+# Create PRD: credit, lending, fraud, scam and suitability PRDs
+
+When the feature moves money or extends credit, protect the customer in the PRD. Edge cases cover an affordability check, clear terms before the customer accepts, a plain decline reason with a next step, and a safe outcome when a payout or payment fails or arrives twice. The guardrail names a harm measure (default, loss, complaint or hardship rate) with a baseline and a pause threshold. The Regulation check call-out stays in, whatever the PM says about approval. If the PM says no approval is needed, write it as an unverified statement from the PM. If two sources give different baselines, show both with their sources, do not pick one, and ask the PM which stands.

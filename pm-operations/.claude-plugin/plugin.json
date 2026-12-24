@@ -1,0 +1,15 @@
+{
+  "name": "pm-operations",
+  "version": "2.0.0",
+  "description": "Run the team rhythm: meeting rhythm, stakeholder updates, stakeholder maps, meeting notes, retros, commitment tracking, utilities.",
+  "author": {
+    "name": "Abhishek Choudhari",
+    "url": "https://www.linkedin.com/in/abhishekchoudhari/"
+  },
+  "keywords": [
+    "product-management",
+    "operations"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/abhishekchoudhari/pm-superic-skills"
+}
